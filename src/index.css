@@ -1,3 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-[#0f172a] via-[#1e293b] to-[#0f172a] text-gray-200;
+  font-family: 'Inter', sans-serif;
+}
